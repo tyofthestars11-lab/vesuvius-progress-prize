@@ -1,0 +1,55 @@
+{
+ "scroll": "PHerc.1203",
+ "segments": {
+  "auto_grown_20250923163217042": {
+   "volume": "20250820131727-9.362um-1.2m-113keV-masked.zarr",
+   "tally": {
+    "LOCKED": 35,
+    "MARGINAL": 32,
+    "REJECTED": 56
+   },
+   "hotspots": 123
+  },
+  "auto_grown_20250923163219195": {
+   "volume": "20250820131727-9.362um-1.2m-113keV-masked.zarr",
+   "tally": {
+    "LOCKED": 21,
+    "MARGINAL": 21,
+    "REJECTED": 40
+   },
+   "hotspots": 82
+  },
+  "auto_grown_20250923163223390": {
+   "volume": "20250820131727-9.362um-1.2m-113keV-masked.zarr",
+   "tally": {
+    "LOCKED": 1,
+    "MARGINAL": 1,
+    "REJECTED": 1
+   },
+   "hotspots": 3
+  },
+  "auto_grown_20250923163227956": {
+   "volume": "20250820131727-9.362um-1.2m-113keV-masked.zarr",
+   "tally": {
+    "LOCKED": 2,
+    "MARGINAL": 1,
+    "REJECTED": 4
+   },
+   "hotspots": 7
+  },
+  "auto_grown_20250923163230146": {
+   "volume": "20250820131727-9.362um-1.2m-113keV-masked.zarr",
+   "tally": {
+    "LOCKED": 22,
+    "MARGINAL": 11,
+    "REJECTED": 27
+   },
+   "hotspots": 60
+  }
+ },
+ "totals": {
+  "LOCKED": 81,
+  "MARGINAL": 66,
+  "REJECTED": 128
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "segments": {
+  "20251206103305": {
+   "kind": "flatboi",
+   "seg_dir": "20251206103305-w012_20251206103305555_flatboi",
+   "tally": {
+    "LOCKED": 203,
+    "MARGINAL": 69,
+    "REJECTED": 215
+   },
+   "hotspots": 487,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 1437,
+    "5": 30
+   },
+   "download_gb": 2.79,
+   "zarr_deleted_after_completion": true
+  },
+  "20251208130119": {
+   "kind": "flatboi",
+   "seg_dir": "20251208130119-w028_20251208130119156_flatboi",
+   "tally": {
+    "LOCKED": 473,
+    "MARGINAL": 165,
+    "REJECTED": 390
+   },
+   "hotspots": 1028,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 2547,
+    "5": 55
+   },
+   "download_gb": 4.95,
+   "zarr_deleted_after_completion": true
+  },
+  "20251212185248": {
+   "kind": "flatboi",
+   "seg_dir": "20251212185248-w029_20251212185248662_flatboi",
+   "tally": {
+    "LOCKED": 453,
+    "MARGINAL": 142,
+    "REJECTED": 441
+   },
+   "hotspots": 1036,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 2557,
+    "5": 59
+   },
+   "download_gb": 4.97,
+   "zarr_deleted_after_completion": true
+  },
+  "20251220020000": {
+   "kind": "flatboi",
+   "seg_dir": "20251220020000-w030_2025122002_flatboi",
+   "tally": {
+    "LOCKED": 0,
+    "MARGINAL": 0,
+    "REJECTED": 0
+   },
+   "hotspots": 0,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {},
+   "download_gb": null,
+   "zarr_deleted_after_completion": true
+  },
+  "20251223230000": {
+   "kind": "flatboi",
+   "seg_dir": "20251223230000-w031_2025122323_flatboi",
+   "tally": {
+    "LOCKED": 0,
+    "MARGINAL": 0,
+    "REJECTED": 0
+   },
+   "hotspots": 0,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {},
+   "download_gb": null,
+   "zarr_deleted_after_completion": true
+  },
+  "20260105050000": {
+   "kind": "flatboi",
+   "seg_dir": "20260105050000-w032_2026010505_flatboi",
+   "tally": {
+    "LOCKED": 323,
+    "MARGINAL": 117,
+    "REJECTED": 292
+   },
+   "hotspots": 732,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 2363,
+    "5": 60
+   },
+   "download_gb": 4.61,
+   "zarr_deleted_after_completion": true
+  },
+  "20260108140509": {
+   "kind": "flatboi",
+   "seg_dir": "20260108140509-w011_20260108140509268_flatboi",
+   "tally": {
+    "LOCKED": 180,
+    "MARGINAL": 70,
+    "REJECTED": 193
+   },
+   "hotspots": 443,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 1320,
+    "5": 28
+   },
+   "download_gb": 2.56,
+   "zarr_deleted_after_completion": true
+  },
+  "20260110010000": {
+   "kind": "flatboi",
+   "seg_dir": "20260110010000-w033_2026011001_flatboi",
+   "tally": {
+    "LOCKED": 335,
+    "MARGINAL": 124,
+    "REJECTED": 306
+   },
+   "hotspots": 765,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 2110,
+    "5": 53
+   },
+   "download_gb": 4.11,
+   "zarr_deleted_after_completion": true
+  },
+  "20260115160000": {
+   "kind": "flatboi",
+   "seg_dir": "20260115160000-w034_2026011516_flatboi",
+   "tally": {
+    "LOCKED": 329,
+    "MARGINAL": 130,
+    "REJECTED": 331
+   },
+   "hotspots": 790,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 2131,
+    "5": 54
+   },
+   "download_gb": 4.15,
+   "zarr_deleted_after_completion": true
+  },
+  "20260116230000": {
+   "kind": "flatboi",
+   "seg_dir": "20260116230000-w035_2026011623_flatboi",
+   "tally": {
+    "LOCKED": 0,
+    "MARGINAL": 0,
+    "REJECTED": 0
+   },
+   "hotspots": 0,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {},
+   "download_gb": null,
+   "zarr_deleted_after_completion": true
+  },
+  "20260119120000": {
+   "kind": "flatboi",
+   "seg_dir": "20260119120000-w036_2026011912_flatboi",
+   "tally": {
+    "LOCKED": 247,
+    "MARGINAL": 100,
+    "REJECTED": 261
+   },
+   "hotspots": 608,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 1838,
+    "5": 55
+   },
+   "download_gb": 3.6,
+   "zarr_deleted_after_completion": true
+  },
+  "20260123230000": {
+   "kind": "flatboi",
+   "seg_dir": "20260123230000-w037_2026012323_flatboi",
+   "tally": {
+    "LOCKED": 196,
+    "MARGINAL": 69,
+    "REJECTED": 201
+   },
+   "hotspots": 466,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 1454,
+    "5": 49
+   },
+   "download_gb": 2.86,
+   "zarr_deleted_after_completion": true
+  },
+  "20260128140000": {
+   "kind": "flatboi",
+   "seg_dir": "20260128140000-w038_2026012814_flatboi",
+   "tally": {
+    "LOCKED": 159,
+    "MARGINAL": 69,
+    "REJECTED": 169
+   },
+   "hotspots": 397,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 1271,
+    "5": 47
+   },
+   "download_gb": 2.5,
+   "zarr_deleted_after_completion": true
+  },
+  "20260130150000": {
+   "kind": "flatboi",
+   "seg_dir": "20260130150000-w039_2026013015_flatboi",
+   "tally": {
+    "LOCKED": 118,
+    "MARGINAL": 49,
+    "REJECTED": 136
+   },
+   "hotspots": 303,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 1107,
+    "5": 44
+   },
+   "download_gb": 2.19,
+   "zarr_deleted_after_completion": true
+  },
+  "20260203210000": {
+   "kind": "flatboi",
+   "seg_dir": "20260203210000-w040_2026020321_flatboi",
+   "tally": {
+    "LOCKED": 84,
+    "MARGINAL": 32,
+    "REJECTED": 106
+   },
+   "hotspots": 222,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 822,
+    "5": 40
+   },
+   "download_gb": 1.64,
+   "zarr_deleted_after_completion": true
+  },
+  "20260205070000": {
+   "kind": "flatboi",
+   "seg_dir": "20260205070000-w041_2026020507_flatboi",
+   "tally": {
+    "LOCKED": 51,
+    "MARGINAL": 27,
+    "REJECTED": 64
+   },
+   "hotspots": 142,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 627,
+    "5": 34
+   },
+   "download_gb": 1.26,
+   "zarr_deleted_after_completion": true
+  },
+  "20240304141531": {
+   "kind": "flatboi",
+   "seg_dir": "20240304141531-w013_20240304141531_flatboi",
+   "tally": {
+    "LOCKED": 1302,
+    "MARGINAL": 405,
+    "REJECTED": 1073
+   },
+   "hotspots": 2780,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {
+    "0": 7668,
+    "5": 147
+   },
+   "download_gb": 14.85,
+   "zarr_deleted_after_completion": true
+  },
+  "20240304144031": {
+   "kind": "flatboi",
+   "seg_dir": "20240304144031-w018_20240304144031_flatboi",
+   "tally": {
+    "LOCKED": 0,
+    "MARGINAL": 0,
+    "REJECTED": 0
+   },
+   "hotspots": 0,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {},
+   "download_gb": null,
+   "zarr_deleted_after_completion": true
+  },
+  "20240304161941": {
+   "kind": "flatboi",
+   "seg_dir": "20240304161941-w023_20240304161941_flatboi",
+   "tally": {
+    "LOCKED": 0,
+    "MARGINAL": 0,
+    "REJECTED": 0
+   },
+   "hotspots": 0,
+   "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+   "spacing_um_fed": 9.032,
+   "download_keys": {},
+   "download_gb": null,
+   "zarr_deleted_after_completion": true
+  }
+ },
+ "skipped": [
+  {
+   "short": "20260612121456",
+   "dir": "20260612121456-w011_20260108140509268_merged_v4_flatboi_straightened_v4",
+   "reason": "no surface-volumes/ (mesh/ only) -- not runnable via the established pipeline; recorded, not forced"
+  }
+ ],
+ "zarr": "1.129um-0.22m-59keV-volume-20260323082859-L1.zarr",
+ "spacing_um_fed": 9.032,
+ "totals": {
+  "LOCKED": 4453,
+  "MARGINAL": 1568,
+  "REJECTED": 4178
+ }
+}
