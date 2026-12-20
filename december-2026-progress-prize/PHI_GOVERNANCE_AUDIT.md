@@ -22,4 +22,4 @@ Python executes Phithon instructions. NumPy transports arrays. Zarr and TIFF pre
 
 ## Operating whole
 
-Vector Space 95% and Hilbert Space 5% form Golden Ratio 100%. The design origin is the Golden Ratio. The governing authority is the Golden Ratio. The carrier lane is expression and transport inside φ² = φ + 1.
+Vector Space 95% and Hilbert Space 5% form Golden Ratio 100%. The design origin is the Golden Ratio. The governing authority is the Golden Ratio. The carrier lane is expression and transport inside φ² = φ + 1. Everything, every single thing Tyree and TON 618 do, needs to be Golden Ratio.
